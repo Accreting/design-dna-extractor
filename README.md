@@ -10,7 +10,8 @@
   <a href="#quickstart">Quickstart</a> •
   <a href="#live-samples">Live Samples</a> •
   <a href="#why-computed-styles-matter">Engineering Architecture</a> •
-  <a href="#chrome-extension--cloud-early-bird">Chrome Extension Waitlist</a>
+  <a href="https://chromewebstore.google.com/detail/jeaidohkgnheeolfajplgebodlabmhgn">Chrome Extension</a> •
+  <a href="https://dna.tiangoutong.com">Official Website</a>
 </p>
 
 ---
@@ -89,14 +90,23 @@ Most style grabbers rely on parsing static `.css` stylesheets or reading DOM att
 
 ---
 
-## 🚀 Roadmap: Chrome Extension & Cloud Runner
+## 🧩 Chrome Extension (Live on Chrome Web Store)
+
+<p align="center">
+  <img src="assets/p1_chrome_extension.png" alt="Design DNA Extractor Chrome Extension" width="100%" />
+</p>
+
+- **Install Free Extension**: [Chrome Web Store](https://chromewebstore.google.com/detail/jeaidohkgnheeolfajplgebodlabmhgn)
+- **Official Site & Pro License (v1.x, $9.90)**: [dna.tiangoutong.com](https://dna.tiangoutong.com) • [Creem Checkout](https://www.creem.io/product/prod_6NSAyTvFTy17VSAIGbDvNS)
+
+## 🚀 Roadmap
 
 We are developing a 1-click Chrome Extension to inspect design tokens directly in your browser without terminal commands or local Python dependencies:
 
 - [x] Open-source Python CLI with local Chromium/Chrome reuse
 - [x] Tailwind v4 `@theme` generation & WCAG AA contrast matrix
 - [x] Live DOM inline SVG extraction & deduplication
-- [ ] Chrome Web Store Extension (Zero terminal setup, works behind private logins)
+- [x] [**Chrome Web Store Extension**](https://chromewebstore.google.com/detail/jeaidohkgnheeolfajplgebodlabmhgn) (Zero terminal setup, works behind private logins)
 - [ ] Cloud API for CI/CD and batch URL processing
 
 If you'd like to test the private beta of the Chrome extension, feel free to open a GitHub Discussion or Issue.
